@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+*.xlsx
+*.xls
+*.xlsm
+Horse Racing Data.xlsx
+Horse_Racing_Data.xlsx
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+models/*
+!models/.gitkeep
+reports/*
+!reports/.gitkeep
+.streamlit/secrets.toml
+start_dashboard.ps1
